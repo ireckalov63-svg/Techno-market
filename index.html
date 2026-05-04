@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ТехноМаркет - Оптовый магазин техники</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js"></script>
+</head>
+    <body>
+        <header>
+            <div class="wholesale-banner">
+                ⚡ Оптовый магазин техники — минимальный заказ от 5 единиц товара
+            </div>
+            <div class="header-content">
+                <div class="logo">
+                    <a href="/" style="text-decoration: none; color: inherit;">
+                        <span>⚡</span> ТехноМаркет
+                    </a>
+                </div>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <input type="text" id="searchInput" placeholder="Поиск товаров...">
+                        <button id="searchButton">🔍</button>
+                        <div class="search-results" id="searchResults"></div>
+                    </div>
+                    <div class="wishlist-icon" id="wishlistIcon">
+                        ❤️
+                        <span class="wishlist-count">0</span>
+                    </div>
+                    <div class="cart-icon" id="cartIcon">
+                        🛒
+                        <span class="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="hero">
+            <h1>Техника нового поколения</h1>
+            <p>Широкий выбор электроники по выгодным ценам. Быстрая доставка и гарантия качества</p>
+            <p class="wholesale-info">📦 Оптовые поставки — минимальный заказ от 5 единиц товара</p>
+            <a href="#" class="btn" id="viewProductsBtn">Смотреть акции</a>
+        </section>
+        <div class="container" id="mainContent">
+            <h2 class="section-title">Категории товаров</h2>
+        <!-- Вкладки -->
+            <div class="tabs">
+                <button class="tab active" data-tab="all">Все товары</button>
+                <button class="tab" data-tab="headphones">Наушники</button>
+                <button class="tab" data-tab="Smart-Watch">Smart - Watch</button>
+                <button class="tab" data-tab="accessories">Акссесуары</button>
+                <button class="tab" data-tab="hair-dryers">Фены и приборы для укладки</button>
+            </div>
+        <!-- Контент вкладок -->
+            <div class="tab-content active" id="tab-all">
+                <div class="products" id="productsContainer">
+        <!-- Товары будут добавлены через JavaScript -->
+                </div>
+            </div>
+            <div class="tab-content" id="tab-headphones">
+                <div class="products" id="headphonesContainer">
+        <!-- Товары наушников будут добавлены через JavaScript -->
+                </div>
+            </div>
+            <div class="tab-content" id="tab-Smart-Watch">
+                <div class="products" id="Smart-WatchContainer">
+        <!-- Товары смарт-часов будут добавлены через JavaScript -->
+                </div>
+            </div>
+            <div class="tab-content" id="tab-accessories">
+                <div class="products" id="accessoriesContainer">
+        <!-- Товары акксесуаров будут добавлены через JavaScript -->
+                </div>
+            </div>
+            <div class="tab-content" id="tab-hair-dryers">
+                <div class="products" id="hair-dryersContainer">
+        <!-- Товары фенов будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+        <!-- Страницы -->
+        <div class="container page-content" id="aboutPage">
+            <div class="page">
+                <h2>О компании</h2>
+                <p>ТехноМаркет — ведущий онлайн-магазин электроники в России. Мы работаем с 2010 года и за это время заслужили доверие более 1 миллиона клиентов.</p>
+                <p>Наша миссия — сделать передовые технологии доступными для каждого. Мы предлагаем широкий ассортимент товаров от ведущих мировых брендов по выгодным ценам.</p>
+                <h3>Наши преимущества:</h3>
+                <ul>
+                    <li>Оригинальная продукция от официальных поставщиков</li>
+                    <li>Гарантия качества на все товары</li>
+                    <li>Быстрая доставка по всей России</li>
+                    <li>Профессиональная техническая поддержка</li>
+                    <li>Удобные способы оплаты</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container page-content" id="deliveryPage">
+            <div class="page">
+                <h2>Доставка и оплата</h2>
+                <h3>Способы доставки:</h3>
+                <ul>
+                    <li><strong>Курьерская доставка</strong> — доставка курьером до двери в течение 1-3 дней</li>
+                    <li><strong>Самовывоз</strong> — заберите товар из одного из наших пунктов выдачи</li>
+                    <li><strong>Почта России</strong> — для удаленных регионов</li>
+                    <li><strong>Транспортные компании</strong> — при заказе крупногабаритных товаров</li>
+                </ul>
+                <h3>Способы оплаты:</h3>
+                <ul>
+                    <li>Наличными при получении</li>
+                    <li>Банковской картой онлайн</li>
+                    <li>Безналичный расчет для юридических лиц</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container page-content" id="warrantyPage">
+            <div class="page">
+                <h2>Гарантия</h2>
+                <p>Все товары, продаваемые в нашем магазине, имеют официальную гарантию производителя сроком от 12 до 24 месяцев.</p>
+                <h3>Условия гарантии:</h3>
+                <ul>
+                    <li>Гарантия распространяется на товары, приобретенные в нашем магазине</li>
+                    <li>Товар должен быть в оригинальной упаковке с документами</li>
+                    <li>Не должно быть следов механических повреждений</li>
+                    <li>Гарантийное обслуживание осуществляется в авторизованных сервисных центрах</li>
+                </ul>
+                <p>Мы также предлагаем расширенную гарантию на дополнительную плату.</p>
+            </div>
+        </div>
+        <div class="container page-content" id="returnsPage">
+            <div class="page">
+                <h2>Возврат</h2>
+                <p>Вы можете вернуть товар в течение 14 дней с момента получения при соблюдении следующих условий:</p>
+                <ul>
+                    <li>Товар не был в эксплуатации</li>
+                    <li>Сохранена оригинальная упаковка и комплектация</li>
+                    <li>Имеется кассовый чек или подтверждение покупки</li>
+                    <li>Товар не входит в перечень непродовольственных товаров надлежащего качества, не подлежащих возврату</li>
+                </ul>
+                <h3>Процедура возврата:</h3>
+                <ol>
+                    <li>Свяжитесь с нами по телефону или через форму на сайте</li>
+                    <li>Предоставьте информацию о товаре и причине возврата</li>
+                    <li>Отправьте товар обратно (доставка за наш счет)</li>
+                    <li>После проверки товара мы вернем деньги на ваш счет</li>
+                </ol>
+            </div>
+        </div>
+        <div class="container page-content" id="contactsPage">
+            <div class="page">
+                <h2>Контакты</h2>
+                <p>Служба поддержки клиентов работает для вас ежедневно с 9:00 до 21:00</p>
+                <h3>Контактная информация:</h3>
+                <ul>
+                    <li><strong>Адрес:</strong> Москва, ул. Техническая, 15</li>
+                    <li><strong>Телефон:</strong> +7 (495) 123-45-67</li>
+                    <li><strong>Email:</strong> info@technomarket.ru</li>
+                    <li><strong>Время работы:</strong> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</li>
+                </ul>
+                <h3>Обратная связь:</h3>
+                <p>Если у вас есть вопросы или предложения, вы можете оставить заявку на сайте или написать нам на почту. Мы ответим в течение 24 часов.</p>
+            </div>
+        </div>
+        <div class="cart-modal" id="cartModal">
+            <div class="cart-header">
+                <h2>Корзина</h2>
+                <button class="close-cart" id="closeCart">×</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+        <!-- Элементы корзины будут добавлены через JavaScript -->
+            </div>
+            <div class="cart-total">
+                Итого: <span id="totalAmount">0</span> ₽
+            </div>
+            <button class="checkout-btn" id="openOrderFormBtn">Оформить заказ</button>
+        </div>
+        <div class="wishlist-modal" id="wishlistModal">
+            <div class="wishlist-header">
+                <h2>Избранное</h2>
+                <button class="close-wishlist" id="closeWishlist">×</button>
+            </div>
+            <div class="wishlist-items" id="wishlistItems">
+        <!-- Элементы избранного будут добавлены через JavaScript -->
+            </div>
+        </div>
+        <div class="product-detail-modal" id="productDetailModal">
+            <button class="close-product-detail" id="closeProductDetail">×</button>
+            <div class="product-detail-content">
+                <div class="product-detail-left">
+                    <img src="" alt="" class="product-detail-image" id="detailImage">
+                </div>
+                <div class="product-detail-right">
+                    <h2 class="product-detail-title" id="detailTitle"></h2>
+                    <div class="product-detail-price" id="detailPrice"></div>
+                    <div class="product-detail-rating" id="detailRating"></div>
+                    <p class="product-detail-description">
+                        Оригинальный товар высокого качества. Полная комплектация, официальная гарантия производителя. 
+                        Быстрая доставка по всей России.
+                    </p>
+                    <div class="product-detail-actions">
+                        <div class="quantity-selector">
+                            <label>Количество:</label>
+                            <div class="quantity-controls-detail">
+                                <button class="quantity-btn-detail minus" id="quantityMinus">-</button>
+                                <input type="number" class="quantity-input-detail" id="detailQuantity" value="1" min="1">
+                                <button class="quantity-btn-detail plus" id="quantityPlus">+</button>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-detail" id="addToCartDetail">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="order-form-modal" id="orderFormModal">
+            <button class="close-form" id="closeOrderForm">×</button>
+            <div class="form-header">
+                <h2>Оформление заказа</h2>
+            </div>
+            <div class="form-group">
+                <label for="customerName">ФИО</label>
+                <input type="text" id="customerName" placeholder="Иванов Иван Иванович">
+                <div class="error-message">Пожалуйста, введите ваше ФИО</div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="customerPhone">Телефон</label>
+                    <input type="tel" id="customerPhone" placeholder="+7 (___) ___-__-__">
+                    <div class="error-message">Введите корректный номер телефона</div>
+                </div>
+                <div class="form-group">
+                    <label for="customerEmail">Email</label>
+                    <input type="email" id="customerEmail" placeholder="example@email.com">
+                    <div class="error-message">Введите корректный email</div>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="deliveryAddress">Адрес доставки</label>
+                <input type="text" id="deliveryAddress" placeholder="Город, улица, дом, квартира">
+                <div class="error-message">Пожалуйста, укажите адрес доставки</div>
+            </div>
+            <div class="form-group">
+                <label for="deliveryMethod">Способ доставки</label>
+                <select id="deliveryMethod">
+                    <option value="">Выберите способ доставки</option>
+                    <option value="pickup">Самовывоз</option>
+                    <option value="post">Почта России</option>
+                    <option value="transport">Транспортная компания</option>
+                </select>
+                <div class="error-message">Выберите способ доставки</div>
+            </div>
+            <div class="form-group">
+                <label for="paymentMethod">Способ оплаты</label>
+                <select id="paymentMethod">
+                    <option value="">Выберите способ оплаты</option>
+                    <option value="card">Банковской картой</option>
+                    <option value="cash">Наличными при получении</option>
+                </select>
+                <div class="error-message">Выберите способ оплаты</div>
+            </div>
+            <div class="form-group">
+                <label for="orderComment">Комментарий к заказу</label>
+                <textarea id="orderComment" rows="3" placeholder="Дополнительная информация"></textarea>
+            </div>
+            <button class="checkout-btn" id="placeOrderBtn">Подтвердить заказ</button>
+        </div>
+        <!-- Модальное окно просмотра товара -->
+        <div class="product-detail-modal" id="productDetailModal">
+            <button class="close-product-detail" id="closeProductDetail">×</button>
+            <div class="product-detail-content">
+                <div class="product-detail-left">
+                    <img src="" alt="" class="product-detail-image" id="detailImage">
+                </div>
+                <div class="product-detail-right">
+                    <h2 class="product-detail-title" id="detailTitle"></h2>
+                    <div class="product-detail-price" id="detailPrice"></div>
+                    <div class="product-detail-rating" id="detailRating"></div>
+                    <p class="product-detail-description">
+                        Оригинальный товар высокого качества. Полная комплектация, официальная гарантия производителя. 
+                        Быстрая доставка по всей России.
+                    </p>
+                    <div class="product-detail-actions">
+                        <div class="quantity-selector">
+                            <label>Количество:</label>
+                            <div class="quantity-controls-detail">
+                                <button class="quantity-btn-detail minus" id="quantityMinus">-</button>
+                                <input type="number" class="quantity-input-detail" id="detailQuantity" value="1" min="1">
+                                <button class="quantity-btn-detail plus" id="quantityPlus">+</button>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-detail" id="addToCartDetail">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="overlay" id="overlay"></div>
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ТехноМаркет</h3>
+                    <p>Лучший онлайн магазин электроники. Широкий ассортимент, выгодные цены и отличное обслуживание.</p>
+                    <div class="social-icons">
+                        <a href="#">f</a>
+                        <a href="#">in</a>
+                        <a href="#">ig</a>
+                        <a href="#">tw</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Каталог</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-page="headphones">Наушники</a></li>
+                        <li><a href="#" class="nav-link" data-page="Smart-Watch">Smart - Watch</a></li>
+                        <li><a href="#" class="nav-link" data-page="accessories">Акссесуары</a></li>
+                        <li><a href="#" class="nav-link" data-page="hair-dryers">Фены и приборы для укладки</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-page="about">О компании</a></li>
+                        <li><a href="#" class="nav-link" data-page="delivery">Доставка и оплата</a></li>
+                        <li><a href="#" class="nav-link" data-page="warranty">Гарантия</a></li>
+                        <li><a href="#" class="nav-link" data-page="returns">Возврат</a></li>
+                        <li><a href="#" class="nav-link" data-page="contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>📍 Москва, ул. Техническая, 15</li>
+                        <li>📞 +7 (495) 123-45-67</li>
+                        <li>✉️ info@technomarket.ru</li>
+                        <li>🕒 Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 ТехноМаркет. Все права защищены.
+            </div>
+        </footer>
+    </body>
+</html>
